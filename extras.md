@@ -1,6 +1,8 @@
 # How to create interactive code wheels
 
-First you have to have the pictures of the discs of course. These must be adjusted to a 800x800 pixel image with a transparent background, example from photoshop:
+## Pictures of the wheels
+
+First you have to have the pictures of the wheels of course. These must be adjusted to a 800x800 pixel image with a transparent background, example from photoshop:
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/28935079/90976876-34d17a80-e541-11ea-934c-92b92fcc6ece.png">
@@ -12,7 +14,9 @@ First you have to have the pictures of the discs of course. These must be adjust
 
 Save them as *.png.
 
-Convert to base64, for example using this online [tool](https://www.browserling.com/tools/image-to-base64).
+## Convert to base64
+
+Convert the pictures to base64, for example using this online [tool](https://www.browserling.com/tools/image-to-base64).
 
 <p>Copy a [template](https://github.com/Beylie/WikiTest/files/5113856/codewheeltemplates.zip).<br>
 <br>
@@ -20,6 +24,8 @@ either<br>
 template_code-wheel-2wheels.HTM (for code wheel with 2 wheels)<br>
 or<br>
 template_code-wheel-3wheels.HTM (for code wheel with 3 wheels)</p>
+
+## HTML edit
 
 <p>Edit the HTM file with any HTML editor (Notepad++ works fine)</p>
 <br>
