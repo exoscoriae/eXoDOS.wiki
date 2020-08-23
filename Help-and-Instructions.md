@@ -84,5 +84,5 @@ Every known dos game that can be located is in eXoDOS.  So yes, that included a 
 ## [How can I run change keymappings for games that support it by using the original configuration (e.g. setup.exe) file? <a name="setupexe"></a>
 You would have to go to the game's conf file and comment out the last 2 lines with a # symbol. Next time you run the game you would then get the dos prompt you would have normally had. To find the game's conf file, look in launchbox at the path it uses to call the .bat file. The conf file is in the same folder. If at some point you mess something up, the original conf files are safely stored in the !DOSmetadata.zip file. You can manually go pull the ones you need back out, or re-run setup and tell it to re-extract the metadata.
 
-## How can I view the manual for game? <a name="manualview"></a>
+## How can I view the manual for game? <a name="viewmanual"></a>
 Right-click the game and then select view manual.
