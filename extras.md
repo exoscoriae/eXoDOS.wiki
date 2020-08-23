@@ -1,6 +1,6 @@
 # How to create interactive code wheels
 
-## Pictures of the wheels
+## (1) Pictures of the wheels
 
 First you have to have the pictures of the wheels of course. These must be adjusted to a 800x800 pixel image with a transparent background, example from photoshop:
 
@@ -14,7 +14,7 @@ First you have to have the pictures of the wheels of course. These must be adjus
 
 Save them as *.png.
 
-## Convert to base64
+## (2) Convert to base64
 
 Convert the pictures to base64, for example using this online [tool](https://www.browserling.com/tools/image-to-base64).
 
@@ -25,7 +25,7 @@ template_code-wheel-2wheels.HTM (for code wheel with 2 wheels)<br>
 or<br>
 template_code-wheel-3wheels.HTM (for code wheel with 3 wheels)</p>
 
-## HTML edit
+## (3) HTML edit
 
 <p>Edit the HTM file with any HTML editor (Notepad++ works fine)</p>
 <br>
