@@ -14,21 +14,23 @@ Save them as *.png.
 
 Convert to base64, for example using this online [tool](https://www.browserling.com/tools/image-to-base64).
 
-Copy a [template](https://github.com/Beylie/WikiTest/files/5113856/codewheeltemplates.zip).
+<p>Copy a [template](https://github.com/Beylie/WikiTest/files/5113856/codewheeltemplates.zip).<br>
+<br>
+either<br>
+template_code-wheel-2wheels.HTM (for code wheel with 2 wheels)<br>
+or<br>
+template_code-wheel-3wheels.HTM (for code wheel with 3 wheels)</p>
 
-either 
-template_code-wheel-2wheels.HTM (for code wheel with 2 wheels)
-or
-template_code-wheel-3wheels.HTM (for code wheel with 3 wheels)
+<p>Edit the HTM file with any HTML editor (Notepad++ works fine)</p>
+<br>
+2-wheel:
 
-<p>Edit the HTM file with any HTML editor (Notepad++ works fine)<br>
-2-wheel:<br>
-   Lines 5, 6, 7, 520, 521<br>
-        change title and name of the game<br>
-   Line 385<br>
-        copy the base64-code from (2) for the background-wheel and replace the current base64 code<br>
-   Line 393<br>
-        copy the base64-code from (2) for the top-wheel and replace the current base64 code</p>
+* Lines 5, 6, 7, 520, 521
+  * change title and name of the game
+* Line 385
+  * copy the base64-code from (2) for the background-wheel and replace the current base64 code
+* Line 393
+  * copy the base64-code from (2) for the top-wheel and replace the current base64 code
 <br>
 3-wheel:
 
