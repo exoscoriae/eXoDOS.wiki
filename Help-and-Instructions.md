@@ -13,6 +13,8 @@
 12. [Why isn't eXoDOS working?](#exodosnotworking)
 13. [I have some DOS games, do you want them for your pack?](#wantdosgame)
 14. [How do I create my own code wheels for games?](#codewheels)
+15. [Where can I find the manual?](#manual)
+16. [Where can I find the V4 covers that were made?](#v4covers)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
@@ -66,3 +68,9 @@ There is a very good chance we already have them. eXo has been at this for a dec
 
 ## How do I create my own code wheels for games? <a name="codewheels"></a>
 Refer to this [page](https://github.com/exoscoriae/eXoDOS/wiki/extras).
+
+## Where can I find the manual? <a name="manual"></a>
+It can be found [here](https://www.retro-exo.com/eXoDOS%20Manual.pdf)
+
+## Where can I find the V4 covers that were made? <a name="v4covers"></a>
+You can find them right [here](https://imgur.com/a/mnCVN#0)
