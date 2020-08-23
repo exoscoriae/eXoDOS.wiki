@@ -1,0 +1,68 @@
+0. [Why aren't my games launching? Why does the windows just close without launching the game? Etc.](#whyyy?)
+1. [How do I merge eXoDOS into my existing LaunchBox installation?](#introduction)
+2. [I have a question related to Win3xO(2015)](#Win3xO)
+3. [When I run setup it says it can’t find the util.zip file. What should do?](#noutil)
+4. [Can I have my games on a different drive from my LaunchBox install?](#diffdrive)
+5. [Can I use eXoDOS with just a handful of games?](#fewgames)
+6. [Can I use some other version of DosBox?](#otherdbv)
+7. [Can I delete the metadata files after install?](#delmeta)
+8. [Some games don’t have box covers, why not?](#nocover)
+9. [How can I help the project?](#helpexo)
+10. [What about Windows 98 games?](#win98games)
+11. [Can I use a compressed drive with eXoDOS?](#compressed)
+12. [Why isn't eXoDOS working?](#exodosnotworking)
+13. [I have some DOS games, do you want them for your pack?](#wantdosgame)
+14. [How do I create my own code wheels for games?](#codewheels)
+
+## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
+Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
+
+## How do I merge eXoDOS into my existing LaunchBox installation? <a name="introduction"></a>
+First: Run setup.bat
+
+Second: copy .\data\platforms\MS-DOS.xml from the exodos folder to your launchbox folder move .\Manuals\MS-DOS\*.* from the exodos folder to your launchbox folder move .\images\MS-DOS\*.* from the exodos folder to your launchbox folder move .\eXoDOS\*.* from the exodos folder to your launchbox folder
+
+Follow these steps exactly. Hypothetical questions before finishing all the steps lead to incorrect assumptions which leads to confusion.
+
+## I have a question related to Win3xO(2015) <a name="#Win3xO"></a>
+Win3xO(2015) is no longer officially supported, however we accept bug reports from it. 
+Win3xO does not work with Launchbox. The next release will.
+The next release is planned for this year and is slated to be named Win3eXo.
+
+## When I run setup it says it can’t find the util.zip file. What should do? <a name="noutil"></a>
+The files are not in their proper folders. Files *must* exist in the exact same data structure as they exist at the-eye. You can’t take a file out of a folder and move it into another folder.
+
+It is unlikely you have downloaded all 7,012 files required. eXoDOS will show all games, regardless of what games you've actually downloaded.
+
+## Can I have my games on a different drive from my LaunchBox install? <a name="diffdrive"></a>
+Sure. Use [symlinks](https://en.wikipedia.org/wiki/Symbolic_link)
+
+## Can I use eXoDOS with just a handful of games? <a name="fewgames"></a>
+Version 5 will offer a download on demand version but while it is possible to download only some games, the front end will still display all of them (and you still have to download all metadata). There is no support for people trying to pull the collection apart.
+
+## Can I use some other version of DosBox? <a name="otherdbv"></a>
+No, it won't be supported and it is discouraged. The version that included are handpicked for optimal performance.
+
+## Can I delete the metadata files after install? <a name="delmeta"></a>
+No.
+
+## Some games don’t have box covers, why not? <a name="nocover"></a>
+Not all games came in boxes. Digital only games do not have covers. If you are a registered user of launchBox you can set it to use the title screen for games that are missing cover scans.
+
+## How can I help the project? <a name="helpexo"></a>
+Read the channels, stick around, and get a feel for the project, who is doing what, and where you might be able to help. When you see the chance to volunteer with something you feel like you can help with, then speak up.
+
+## What about Windows 98 games? <a name="win98games"></a>
+The feasibility of a Win98 project is still being looked at. Peter Molyneux has a auto response for this that cuts right to the point if you type Win98 in Discord.
+
+## Can I use a compressed drive with eXoDOS? <a name="compressed"></a>
+It isn't supported and we discourage you from using it.
+
+## Why isn't eXoDOS working? <a name="exodosnotworking"></a>
+You are welcome to ask on Discord, but be sure to actually post your full problem. Describe why it doesn't work. Where does it go wrong? Do you get an error message? Can you see games in the front end? The more details you give, the better chance the team has of helping you.
+
+## I have some DOS games, do you want them for your pack? <a name="wantdosgame"></a>
+There is a very good chance we already have them. eXo has been at this for a decade or so now. Check the packs, and if you still think you have something rare, be sure to post on Discord and let us know! if it's listed at Mobygames, then there is a 99% chance we have it.
+
+## How do I create my own code wheels for games? <a name="codewheels"></a>
+Refer to this [page](https://github.com/exoscoriae/eXoDOS/wiki/extras).
