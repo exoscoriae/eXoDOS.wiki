@@ -11,14 +11,14 @@
 * [Discord][discord]
 * [Mail eXo][mailexo]
 
-[home]: https://github.com/Beylie/WikiTest/wiki
+[home]: https://github.com/exoscoriae/eXoDOS/wiki
 [downloads]: https://www.retro-exo.com/
-[dosboxversions]: https://github.com/Beylie/WikiTest/wiki/DosBox-Versions
-[exoconf]: https://github.com/Beylie/WikiTest/wiki/eXoConf
-[soundcards]: https://github.com/Beylie/WikiTest/wiki/Emulated-Soundcards
-[3dfx]: https://github.com/Beylie/WikiTest/wiki/3dfx
-[networking]: https://github.com/Beylie/WikiTest/wiki/networking
-[H&I]: https://github.com/Beylie/WikiTest/wiki/Help-and-Instructions
-[extras]: https://github.com/Beylie/WikiTest/wiki/extras
+[dosboxversions]: https://github.com/exoscoriae/eXoDOS/wiki/DosBox-Versions
+[exoconf]: https://github.com/exoscoriae/eXoDOS/wiki/eXoConf
+[soundcards]: https://github.com/exoscoriae/eXoDOS/wiki/Emulated-Soundcards
+[3dfx]: https://github.com/exoscoriae/eXoDOS/wiki/3dfx
+[networking]: https://github.com/exoscoriae/eXoDOS/wiki/networking
+[H&I]: https://github.com/exoscoriae/eXoDOS/wiki/Help-and-Instructions
+[extras]: https://github.com/exoscoriae/eXoDOS/wiki/extras
 [discord]: https://discord.gg/37FYaUZ
 [mailexo]: mailto:retroexo@gmail.com
