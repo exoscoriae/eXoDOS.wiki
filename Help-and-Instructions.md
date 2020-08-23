@@ -15,7 +15,7 @@
 14. [How do I create my own code wheels for games?](#codewheels)
 15. [Where can I find the manual?](#manual)
 16. [Where can I find the covers that were made for eXoDOS in 2014?](#oldcovers)
-17 [Does eXoDOS contain shareware?](#shareware)
+17. [Does eXoDOS contain shareware?](#shareware)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
