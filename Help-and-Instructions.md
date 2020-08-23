@@ -15,6 +15,7 @@
 14. [How do I create my own code wheels for games?](#codewheels)
 15. [Where can I find the manual?](#manual)
 16. [Where can I find the covers that were made for eXoDOS in 2014?](#oldcovers)
+17 [Does eXoDOS contain shareware?](#shareware)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
@@ -74,3 +75,6 @@ It can be found [here](https://www.retro-exo.com/eXoDOS%20Manual.pdf)
 
 ## Where can I find the covers that were made for eXoDOS in 2014? <a name="oldcovers"></a>
 You can find them right [here](https://imgur.com/a/mnCVN#0)
+
+## Does eXoDOS contain shareware? <a name="shareware"></a>
+Every known dos game that can be located is in eXoDOS.  So yes, that included a metric ton of shareware. If a registered version is available, we obviously opt for that over an unregistered version, however in many cases a registered version simply doesn't exist.  Whether the original author is long gone or simply lost the files, there is a multitude of reasons why some games do not have registered versions are included in shareware format only.
