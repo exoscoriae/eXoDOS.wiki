@@ -30,11 +30,11 @@ template_code-wheel-3wheels.HTM (for code wheel with 3 wheels)
    Line 393<br>
         copy the base64-code from (2) for the top-wheel and replace the current base64 code<br>
 3-wheel:<br>
-- Lines 5, 6, 7, 527, 528<br>
-  - change title and name of the game<br>
-- Line 384<br>
-  - copy the base64-code from (2) for the background-wheel and replace the current base64 code<br>
-- Line 392<br>
-  - copy the base64-code from (2) for the middle-wheel and replace the current base64 code<br>
-- Line 400<br>
+- Lines 5, 6, 7, 527, 528
+  - change title and name of the game
+- Line 384
+  - copy the base64-code from (2) for the background-wheel and replace the current base64 code
+- Line 392
+  - copy the base64-code from (2) for the middle-wheel and replace the current base64 code
+- Line 400
   - copy the base64-code from (2) for the top-wheel and replace the current base64 code</p>
