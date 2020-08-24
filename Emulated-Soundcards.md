@@ -15,6 +15,7 @@ Since eXoDOS v4 you have the ability to choose between different sound setups wh
 * [Tandy](#tandy)
 * [PC Speaker](#pcspeaker)
 * [AdLib Music Synthesizer Card](#adlib)
+* [AdLib Gold 1000](#adlibgold)
 
 
 Later DOS compatible soundcards such as the Sound Blaster AWE32 and AWE64 are not supported by DOSBox.
