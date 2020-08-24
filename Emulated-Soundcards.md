@@ -21,10 +21,10 @@ Since eXoDOS v4 you have the ability to choose between different sound setups wh
 Later DOS compatible soundcards such as the Sound Blaster AWE32 and AWE64 are not supported by DOSBox.
 
 ## Roland MT-32 <a name="mt32"></a>
-The gold standard for games from 1987-1992. Many composers created their music on this, so it is the most "original" sound for games of the period. At an original price of $695 though, you might have been considered a rich douche-bag if you had one. This was not an internal sound card but rather an external midi box.
+The gold standard for games from 1987-1992. Many composers created their music on this, so it is the most "original" sound for games of the period. At an original price of $695 though, you might have been considered a rich douche-bag if you had one. This was not an internal sound card but rather an external midi box. Sometimes known as LAPC-I.
 
 ## Roland Sound Canvas (SC-55) <a name="soundcanvas"></a>
-A 24 voice external device which supported the General MIDI standard. It had a sound bank of 128 instruments. Roland's follow-up to the MT32. The SC-55 was the first sound module to incorporate the new (at the time) General MIDI format. It overtook MT-32 as the standard from around 1993. It quite often sounds amazing. This one was even more expensive than the MT-32 though, so there were only 3 verified owners in the entire world.
+A 24 voice external device which supported the General MIDI standard. It had a sound bank of 128 instruments. Roland's follow-up to the MT32. The SC-55 was the first sound module to incorporate the new (at the time) General MIDI format. It overtook MT-32 as the standard from around 1993. It quite often sounds amazing. This one was even more expensive than the MT-32 though, so there were only 3 verified owners in the entire world. Sometimes know as SCC-1.
 
 ## Gravis Ultrasound <a name="ultrasound"></a>
 With certain games, this card really stands out. Technology wise, it is very comparable to a Sound Blaster 16.
@@ -79,27 +79,3 @@ A 6-voice FM synth with 5 percussion instruments. It did not support digital aud
 
 ## AdLib Gold 1000 <a name="adlibgold"></a>
 The Gold 1000 used a later generation Yamaha YMF262 (OPL3) and 12-bit digital PCM capability while retaining backward compatibility with OPL2 through the OPL3 chip. The onboard Yamaha YMZ263-F also performs 2x oversampling, which would affect the OPL3 output slightly. Very few games supported it.
-
-//unedited notes
-@Python @Boohyaka just for completeness, this was the sound options list:
-It will mostly be SB16, MT32, General Midi, Sound Canvas. If it has those we want an install for each
-if its an older game then you may see choices like covox, creative sound system, game blaster, tandy. In those cases we want those as well.
-
-Older Games:
-Covox (Covox Speech Thing if its specific, Covox Sound Master is not supported in Dosbox)
-Creative Music System (CMS)
-Game Blaster (GB)
-Tandy
-Disney Sound Source
-PS/1
-Innovation Sound Standard (ISS)
-
-Most Games:
-MT-32 (Can also be known as LAPC-I)
-SC-55 (Can also be known as Sound Canvas or SCC-1)
-General Midi (Only if Sound Canvas\SC-55 not listed)
-MPU-401 (some old games will list this, but we are only interested if MT-32, SC-55, General Midi arent listed)
-SB16
-
-Note that when choosing a music card like MT-32, SC-55, GM, or MPU-401 then you will usually be allowed to choose another card for sound FX. In these cases always choose SB16 for that audio setup.
-Probably best to do GUS as well, just not sure if we will implement it.
