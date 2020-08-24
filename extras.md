@@ -18,12 +18,12 @@ Save them as *.png.
 
 Convert the pictures to base64, for example using this online [tool](https://www.browserling.com/tools/image-to-base64).
 
-<p>Copy a [template](https://github.com/Beylie/WikiTest/files/5113856/codewheeltemplates.zip).<br>
-<br>
+Copy a [template](https://github.com/Beylie/WikiTest/files/5113856/codewheeltemplates.zip).
+<br><br>
 either<br>
 template_code-wheel-2wheels.HTM (for code wheel with 2 wheels)<br>
 or<br>
-template_code-wheel-3wheels.HTM (for code wheel with 3 wheels)</p>
+template_code-wheel-3wheels.HTM (for code wheel with 3 wheels)
 
 ## (3) HTML edit
 
