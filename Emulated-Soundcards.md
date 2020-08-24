@@ -3,8 +3,7 @@ This is WIP.
 Since eXoDOS v4 you have the ability to choose between different sound setups when you launch games. Not all games offer all of the following options, but these are the possibilities:
 
 * [Roland MT-32](#mt32)
-* [Roland SC-55](#sc55)
-* [Roland Sound Canvas](#soundcanvas)
+* [Roland Sound Canvas (SC-55)](#soundcanvas)
 * [OPL3 - Sound Blaster Pro II / Sound Blaster 16](#opl3)
 * [Gravis Ultrasound](#ultrasound)
 * [Creative Music System](#cms)
@@ -13,13 +12,13 @@ Since eXoDOS v4 you have the ability to choose between different sound setups wh
 * [Covox Speech Thing](#covox)
 * [Disney Sound Source](#soundsource)
 * [Innovation Computer Corporation SSI 2001](#SSI)
-* [Tandy 3](#tandy3)
+* [Tandy](#tandy)
 * [PC Speaker](#pcspeaker)
 
 ## Roland MT-32 <a name="mt32"></a>
 The gold standard for games from 1987-1992. Many composers created their music on this, so it is the most "original" sound for games of the period. At an original price of $695 though, you might have been considered a rich douche-bag if you had one. This was not an internal sound card but rather an external midi box.
 
-## Roland Sound Canvas (SC55) <a name="soundcanvas"></a>
+## Roland Sound Canvas (SC-55) <a name="soundcanvas"></a>
 A 24 voice external device which supported the General MIDI standard. It had a sound bank of 128 instruments. Roland's follow-up to the MT32. The SC-55 was the first sound module to incorporate the new (at the time) General MIDI format. It overtook MT-32 as the standard from around 1993. It quite often sounds amazing. This one was even more expensive than the MT-32 though, so there were only 3 verified owners in the entire world.
 
 ## OPL3 - Sound Blaster Pro II / Sound Blaster 16 <a name="opl3"></a>
@@ -58,7 +57,7 @@ The Disney Sound System is configured under the speaker category
 
 ## Innovation Computer Corporation SSI 2001 <a name="SSI"></a>
 
-## Tandy <a name="tandy3"></a>
+## Tandy <a name="tandy"></a>
 It's like a PC speaker with extra reverb and synthy sounds. It's what the 80's thought the future sounded like. It could generate 3 tones as well as white noise (useful for synthesizing percussion). 
 
 The Tandy 1000 was based on the IBM PCjr and like the PCjr it included not only the standard PC speaker but also the TI-SN76496 sound chip which provided three square wave tone generators and one white noise generator. This made for much higher quality sound effects and music than the standard PC Speaker. The Tandy 1000 TL and SL added an 8-bit DAC for realistic sound effects.
