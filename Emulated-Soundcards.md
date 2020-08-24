@@ -4,24 +4,26 @@ Since eXoDOS v4 you have the ability to choose between different sound setups wh
 
 * [Roland MT-32](#mt32)
 * [Roland Sound Canvas (SC-55)](#soundcanvas)
-* [OPL3 - Sound Blaster Pro II / Sound Blaster 16](#opl3)
 * [Gravis Ultrasound](#ultrasound)
 * [Creative Music System](#cms)
 * [Creative Game Blaster](#gameblaster)
 * [Creative Sound Blaster](#sb)
+* [Creative Sound Blaster Pro II / Sound Blaster 16](#sb16)
 * [Covox Speech Thing](#covox)
 * [Disney Sound Source](#soundsource)
 * [Innovation Computer Corporation SSI 2001](#SSI)
 * [Tandy](#tandy)
 * [PC Speaker](#pcspeaker)
+* [AdLib Music Synthesizer Card](#adlib)
+
+
+Later DOS compatible soundcards such as the Sound Blaster AWE32 and AWE64 are not supported by DOSBox.
 
 ## Roland MT-32 <a name="mt32"></a>
 The gold standard for games from 1987-1992. Many composers created their music on this, so it is the most "original" sound for games of the period. At an original price of $695 though, you might have been considered a rich douche-bag if you had one. This was not an internal sound card but rather an external midi box.
 
 ## Roland Sound Canvas (SC-55) <a name="soundcanvas"></a>
 A 24 voice external device which supported the General MIDI standard. It had a sound bank of 128 instruments. Roland's follow-up to the MT32. The SC-55 was the first sound module to incorporate the new (at the time) General MIDI format. It overtook MT-32 as the standard from around 1993. It quite often sounds amazing. This one was even more expensive than the MT-32 though, so there were only 3 verified owners in the entire world.
-
-## OPL3 - Sound Blaster Pro II / Sound Blaster 16 <a name="opl3"></a>
 
 ## Gravis Ultrasound <a name="ultrasound"></a>
 With certain games, this card really stands out. Technology wise, it is very comparable to a Sound Blaster 16.
@@ -33,16 +35,20 @@ However, the Ultrasound eschewed any attempt at backwards-compatibility with AdL
 One quirk of the Ultrasound is that, unlike most synthesizers, it did not come with any voices pre-installed on the card. All voices had to be installed from disk either at driver load time or by the application. Because of this, a set of drivers and "patch files" is needed in order to use the Ultrasound in DOSBox.
 
 ## Creative Music System <a name="cms"></a>
+Essentially a 12 channel Tandy chip on steroids. AKA Game Blaster at Radio Shack.
 
 ## Creative Game Blaster <a name="gameblaster"></a>
 It's like a soundblaster run through a garbage disposal. It's neat, especially for the time, but isn't very common.
 
 ## Creative Sound Blaster <a name="sb"></a>
-The most common sound type, and the one most games in previous versions of eXoDOS were set to use. It's what your dad had.
+The most common sound type, and the one most games in previous versions of eXoDOS were set to use. It's what your dad had. It combined an 11-voice FM synth with a DAC.
 
 The Sound Blaster is widely considered the most popular audio device standard. In the DOS era of games, it came in several editions. In most cases sb16 is the best option for DOSBox, though many older games that were produced before the SB16 was manufactured might have some issues with working with the otherwise backwards-compatible device. 
 
 Due to its advanced features, competitive price point, and backwards-compatibility with AdLib cards, Soundblaster became considered the "standard" for special effects reproduction in many applications and games. (Sadly, once they drove all the competition out of business, the "competitive price point" went away.) Although they have internal synthesizers, Sound Blaster cards are not MPU-401 compatible, and were therefore often coupled with a MIDI card for enhanced music emulation.
+
+## Creative Sound Blaster Pro II / Sound Blaster 16 <a name="sb16"></a>
+The Sound Blaster Pro II and Sound Blaster 16 featured OLP3 with the SB16 supporting 16bit CD quality digital sampling, MPU-401 compatability, and the ability to connect a WaveBlaster daughterboard.
 
 ## Covox Speech Thing <a name="covox"></a>
 
@@ -66,6 +72,9 @@ The Tandy 1000 was based on the IBM PCjr and like the PCjr it included not only 
 It beeps and boops. A noise emitter capable of one sound at a time.
 
 The most ubiquitous audio device of all time. Built into every personal computer to this very day, the PC Speaker acts as diagnostic device during the initial booting up of a computer. (to inform the user, in a series of beeps, if there is any low level hardware issue) Early game developers utilized the PC Speaker to generate music and sound effects - to good effect. Later, some developers invented ways to generate complex audio through the PC Speaker, even reproducing voice. Very few games utilized the PC Speaker in this way, as the CPU requirements were high and the quality was severely limited. However, a Windows driver was written that allowed Windows games to utilize the PC Speaker in this manner, which was useful if the user had no other sound device.
+
+## AdLib Music Synthesizer Card <a name="adlib"></a>
+A 6-voice FM synth with 5 percussion instruments. It did not support digital audio.
 
 //unedited notes
 @Python @Boohyaka just for completeness, this was the sound options list:
