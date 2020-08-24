@@ -17,7 +17,6 @@ Since eXoDOS v4 you have the ability to choose between different sound setups wh
 * [AdLib Music Synthesizer Card](#adlib)
 * [AdLib Gold 1000](#adlibgold)
 
-
 Later DOS compatible soundcards such as the Sound Blaster AWE32 and AWE64 are not supported by DOSBox.
 
 ## Roland MT-32 <a name="mt32"></a>
@@ -27,7 +26,7 @@ The gold standard for games from 1987-1992. Many composers created their music o
 A 24 voice external device which supported the General MIDI standard. It had a sound bank of 128 instruments. Roland's follow-up to the MT32. The SC-55 was the first sound module to incorporate the new (at the time) General MIDI format. It overtook MT-32 as the standard from around 1993. It quite often sounds amazing. This one was even more expensive than the MT-32 though, so there were only 3 verified owners in the entire world. Sometimes know as SCC-1.
 
 ## Gravis Ultrasound <a name="ultrasound"></a>
-With certain games, this card really stands out. Technology wise, it is very comparable to a Sound Blaster 16.
+With certain games, this card really stands out. Technology wise, it is very comparable to a Sound Blaster 16. The GUS allowed custom sound banks to be loaded to it as well as the use of wavetables to mimic real-life instruments.
 
 The Gravis Ultrasound was an advanced synthesizer released by an unlikely manufacturer: Canadian joystick company Advanced Gravis. Its audio was far ahead of any other consumer device of the time, supporting wave-table synthesis, stereo sound, 14-channel playback at 44.1 KHz or a whopping 32 channels of playback at 19.2 KHz.
 
