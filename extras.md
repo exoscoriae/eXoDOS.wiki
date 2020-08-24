@@ -17,15 +17,16 @@ Save them as *.png.
 ## (2) Convert to base64
 
 Convert the pictures to base64, for example using this online [tool](https://www.browserling.com/tools/image-to-base64).
+Save the base64-code results for later use.
 
-Copy a [template](https://github.com/Beylie/WikiTest/files/5113856/codewheeltemplates.zip).
+## (3) HTML edit
+
+Copy a [template](https://github.com/Beylie/WikiTest/files/5113856/codewheeltemplates.zip) and rename it
 <br><br>
 either<br>
 template_code-wheel-2wheels.HTM (for code wheel with 2 wheels)<br>
 or<br>
 template_code-wheel-3wheels.HTM (for code wheel with 3 wheels)
-
-## (3) HTML edit
 
 <p>Edit the HTM file with any HTML editor (Notepad++ works fine)</p>
 <br>
