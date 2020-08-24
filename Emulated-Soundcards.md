@@ -21,7 +21,7 @@ Since eXoDOS v4 you have the ability to choose between different sound setups wh
 Later DOS compatible soundcards such as the Sound Blaster AWE32 and AWE64 are not supported by DOSBox.
 
 ## Roland MT-32 <a name="mt32"></a>
-The gold standard for games from 1987-1992. Many composers created their music on this, so it is the most "original" sound for games of the period. At an original price of $695 though, you might have been considered a rich douche-bag if you had one. This was not an internal sound card but rather an external midi box. Sometimes known as LAPC-I.
+The gold standard for games from 1987-1992. Many composers created their music on this, so it is the most "original" sound for games of the period. At an original price of $695 though, you might have been considered a rich douche-bag if you had one. This was not an internal sound card but rather an external midi box. Sometimes known as LAPC-I if used with a MPU-401.
 
 ## Roland Sound Canvas (SC-55) <a name="soundcanvas"></a>
 A 24 voice external device which supported the General MIDI standard. It had a sound bank of 128 instruments. Roland's follow-up to the MT32. The SC-55 was the first sound module to incorporate the new (at the time) General MIDI format. It overtook MT-32 as the standard from around 1993. It quite often sounds amazing. This one was even more expensive than the MT-32 though, so there were only 3 verified owners in the entire world. Sometimes know as SCC-1.
