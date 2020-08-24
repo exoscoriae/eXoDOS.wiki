@@ -17,12 +17,11 @@ Since eXoDOS v4 you have the ability to choose between different sound setups wh
 * [PC Speaker](#pcspeaker)
 
 ## Roland MT-32 <a name="mt32"></a>
-The gold standard for games from 1987-1992. Many composers created their music on this, so it is the most "original" sound for games of the period. At an original price of $695 though, you might have been considered a rich douche-bag if you had one.
+The gold standard for games from 1987-1992. Many composers created their music on this, so it is the most "original" sound for games of the period. At an original price of $695 though, you might have been considered a rich douche-bag if you had one. This was not an internal sound card but rather an external midi box.
 
-## Roland SC-55 <a name="sc55"></a>
-Roland's follow-up to the MT32. The SC-55 was the first sound module to incorporate the new (at the time) General MIDI format. It overtook MT-32 as the standard from around 1993. It quite often sounds amazing. This one was even more expensive than the MT-32 though, so there were only 3 verified owners in the entire world.
+## Roland Sound Canvas (SC55) <a name="soundcanvas"></a>
+A 24 voice external device which supported the General MIDI standard. It had a sound bank of 128 instruments. Roland's follow-up to the MT32. The SC-55 was the first sound module to incorporate the new (at the time) General MIDI format. It overtook MT-32 as the standard from around 1993. It quite often sounds amazing. This one was even more expensive than the MT-32 though, so there were only 3 verified owners in the entire world.
 
-## Roland Sound Canvas <a name="soundcanvas"></a>
 ## OPL3 - Sound Blaster Pro II / Sound Blaster 16 <a name="opl3"></a>
 
 ## Gravis Ultrasound <a name="ultrasound"></a>
@@ -60,12 +59,12 @@ The Disney Sound System is configured under the speaker category
 ## Innovation Computer Corporation SSI 2001 <a name="SSI"></a>
 
 ## Tandy <a name="tandy3"></a>
-It's like a PC speaker with extra reverb and synthy sounds. It's what the 80's thought the future sounded like.
+It's like a PC speaker with extra reverb and synthy sounds. It's what the 80's thought the future sounded like. It could generate 3 tones as well as white noise (useful for synthesizing percussion). 
 
 The Tandy 1000 was based on the IBM PCjr and like the PCjr it included not only the standard PC speaker but also the TI-SN76496 sound chip which provided three square wave tone generators and one white noise generator. This made for much higher quality sound effects and music than the standard PC Speaker. The Tandy 1000 TL and SL added an 8-bit DAC for realistic sound effects.
 
 ## PC Speaker <a name="pcspeaker"></a>
-It beeps and boops.
+It beeps and boops. A noise emitter capable of one sound at a time.
 
 The most ubiquitous audio device of all time. Built into every personal computer to this very day, the PC Speaker acts as diagnostic device during the initial booting up of a computer. (to inform the user, in a series of beeps, if there is any low level hardware issue) Early game developers utilized the PC Speaker to generate music and sound effects - to good effect. Later, some developers invented ways to generate complex audio through the PC Speaker, even reproducing voice. Very few games utilized the PC Speaker in this way, as the CPU requirements were high and the quality was severely limited. However, a Windows driver was written that allowed Windows games to utilize the PC Speaker in this manner, which was useful if the user had no other sound device.
 
