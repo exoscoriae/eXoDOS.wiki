@@ -76,6 +76,9 @@ The most ubiquitous audio device of all time. Built into every personal computer
 ## AdLib Music Synthesizer Card <a name="adlib"></a>
 A 6-voice FM synth with 5 percussion instruments. It did not support digital audio.
 
+## AdLib Gold 1000 <a name="adlibgold"></a>
+The Gold 1000 used a later generation Yamaha YMF262 (OPL3) and 12-bit digital PCM capability while retaining backward compatibility with OPL2 through the OPL3 chip. The onboard Yamaha YMZ263-F also performs 2x oversampling, which would affect the OPL3 output slightly. Very few games supported it.
+
 //unedited notes
 @Python @Boohyaka just for completeness, this was the sound options list:
 It will mostly be SB16, MT32, General Midi, Sound Canvas. If it has those we want an install for each
