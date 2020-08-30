@@ -51,6 +51,7 @@ Due to its advanced features, competitive price point, and backwards-compatibili
 The Sound Blaster Pro II and Sound Blaster 16 featured OLP3 with the SB16 supporting 16bit CD quality digital sampling, MPU-401 compatability, and the ability to connect a WaveBlaster daughterboard.
 
 ## Covox Speech Thing <a name="covox"></a>
+The Covox Speech Thing is an external audio device attached to the computer to output digital sound. It was composed of a primitive 8-bit DAC using a resistor ladder and an analogue signal output, and plugged into the printer port of the PC.
 
 ## Disney Sound Source <a name="soundsource"></a>
 The Disney Sound Source was an external audio device that connected to a PC via a Parallel Port, also known as the Printer Port. An enhanced version of the Covox Speech Accelerator with "Mickey Mouse" ears on top, the device was surprisingly capable of producing polyphonic audio and voice. The sound quality is distinctive and tinny, though by no means high quality. One notable game that supported the device was Sierra's King's Quest 6 which managed to provide an audio experience similar to the Sound Blaster audio card.
