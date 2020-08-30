@@ -63,6 +63,7 @@ A Windows driver exists (as with the PC Speaker) that can let the device work as
 The Disney Sound System is configured under the speaker category
 
 ## Innovation Computer Corporation SSI 2001 <a name="SSI"></a>
+The SSI 2001 is a sound card that was manufactured by Innovation Computer Corporation. It is essentially a Commodore SID chip for PCs, in particular, the 6581. Despite the popularity of the SID in the Commodore 64 scene, the card never caught on in PC market and was only supported by a handful of games, mostly because cards that offered FM synthesis (including the AdLib) were already on the market.
 
 ## Tandy <a name="tandy"></a>
 It's like a PC speaker with extra reverb and synthy sounds. It's what the 80's thought the future sounded like. It could generate 3 tones as well as white noise (useful for synthesizing percussion). 
