@@ -18,6 +18,7 @@
 17. [Does eXoDOS contain shareware?](#shareware)
 18. [How can I run change keymappings for games that support it by using the original configuration e.g. setup.exe file?](#setupexe)
 19. [How can I view the manual for game?](#viewmanual)
+20. [What should I do if my game is stuttering?](#stuttering)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
@@ -86,3 +87,8 @@ You would have to go to the game's conf file and comment out the last 2 lines wi
 
 ## How can I view the manual for game? <a name="viewmanual"></a>
 Right-click the game and then select view manual.
+
+## What should I do if my game is stuttering? <a name="stuttering"></a>
+* Update your graphics drivers.
+* Disable v-sync for dosbox in your video card settings.
+* Ask one of the eXoDOS staff to check if the issue persists.
