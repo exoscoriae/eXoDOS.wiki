@@ -26,7 +26,10 @@ Did you download the whole torrent without editing it? Are you sure you didn't m
 ## How do I merge eXoDOS into my existing LaunchBox installation? <a name="introduction"></a>
 First: Run setup.bat
 
-Second: copy .\data\platforms\MS-DOS.xml from the exodos folder to your launchbox folder move .\Manuals\MS-DOS\*.* from the exodos folder to your launchbox folder move .\images\MS-DOS\*.* from the exodos folder to your launchbox folder move .\eXoDOS\*.* from the exodos folder to your launchbox folder
+Second: copy .\data\platforms\MS-DOS.xml from the exodos folder to your launchbox folder 
+move .\Manuals\MS-DOS\*.* from the exodos folder to your launchbox folder
+move .\images\MS-DOS\*.* from the exodos folder to your launchbox folder
+move .\eXoDOS\*.* from the exodos folder to your launchbox folder
 
 Follow these steps exactly. Hypothetical questions before finishing all the steps lead to incorrect assumptions which leads to confusion.
 
