@@ -19,6 +19,7 @@
 18. [How can I run change keymappings for games that support it by using the original configuration e.g. setup.exe file?](#setupexe)
 19. [How can I view the manual for game?](#viewmanual)
 20. [What should I do if my game is stuttering?](#stuttering)
+21. [Do I need to download ScummVM if I've downloaded eXoDOS?](#scummvmonly)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
@@ -98,3 +99,6 @@ Right-click the game and then select view manual.
 * Update your graphics drivers.
 * Disable v-sync for dosbox in your video card settings.
 * Ask one of the eXoDOS staff to check if the issue persists.
+
+## Do I need to download ScummVM if I've downloaded eXoDOS? <a name="scummvmonly"></a>
+eXoDOS does NOT have all the ScummVM games as ScummVM contains games from non-DOS platforms.
