@@ -20,6 +20,7 @@
 19. [How can I view the manual for game?](#viewmanual)
 20. [What should I do if my game is stuttering?](#stuttering)
 21. [Do I need to download ScummVM if I've downloaded eXoDOS?](#scummvmonly)
+22. [Can I rename Launchbox playlists in eXoDOS?](#renameplaylist)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
@@ -102,3 +103,6 @@ Right-click the game and then select view manual.
 
 ## Do I need to download ScummVM if I've downloaded eXoDOS? <a name="scummvmonly"></a>
 eXoDOS does NOT have all the ScummVM games as ScummVM contains games from non-DOS platforms.
+
+## Can I rename Launchbox playlists in eXoDOS? <a name="renameplaylist"></a>
+The plugin just changes the status of the param "installed" for each game. The playlist is an automatically populated playlist in LB that lists the "installed" games. So you can rename it or create a new one, you just have to make sure that you choose the right platform if you change "MS-DOS" to something else.
