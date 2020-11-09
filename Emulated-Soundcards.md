@@ -2,6 +2,9 @@ This is WIP.
 
 Since eXoDOS v4 you have the ability to choose between different sound setups when you launch games. Not all games offer all of the following options, but these are the possibilities:
 
+Some interesting reading: https://www.crossfire-designs.de/index.php?lang=en&what=articles&name=showarticle.htm&article=soundcards
+Some samples of some of the different cards: https://www.dosforum.de/_sub-sound/
+
 * [Roland MT-32](#mt32)
 * [Roland Sound Canvas (SC-55)](#soundcanvas)
 * [Gravis Ultrasound](#ultrasound)
