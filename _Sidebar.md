@@ -9,7 +9,7 @@
 * [Help and Instructions][H&I]
 * [Extras][extras]
 * [Discord][discord]
-* [Mail eXo][mailexo]
+* [Contact eXo][mailexo]
 
 [home]: https://github.com/exoscoriae/eXoDOS/wiki
 [downloads]: https://www.retro-exo.com/
