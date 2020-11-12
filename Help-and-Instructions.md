@@ -21,6 +21,7 @@
 20. [What should I do if my game is stuttering?](#stuttering)
 21. [Do I need to download ScummVM if I've downloaded eXoDOS?](#scummvmonly)
 22. [Can I rename Launchbox playlists in eXoDOS?](#renameplaylist)
+23. [How do I display game-play or title screen images for games in eXoDOS that don't have covers?](#nocovers)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
@@ -106,3 +107,6 @@ eXoDOS does NOT have all the ScummVM games as ScummVM contains games from non-DO
 
 ## Can I rename Launchbox playlists in eXoDOS? <a name="renameplaylist"></a>
 The plugin just changes the status of the param "installed" for each game. The playlist is an automatically populated playlist in LB that lists the "installed" games. So you can rename it or create a new one, you just have to make sure that you choose the right platform if you change "MS-DOS" to something else.
+
+## How do I display game-play or title screen images for games in eXoDOS that don't have covers? <a name="nocovers"></a>
+First of all, you need to have a registered version of Launchbox. Go to Tools > Options > Media > Box Front Priorities (or whatever image you want to create a new priority for) > Check something like "Screenshot - Game Title" or "Screenshot - Gameplay". Click OK. Then go back to Tools > Refresh All Images to make it actually appear.
