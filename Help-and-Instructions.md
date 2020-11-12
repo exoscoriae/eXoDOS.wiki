@@ -1,3 +1,7 @@
+eXoDOS V5's manual can be found [here](https://www.retro-exo.com/eXoDOS%20Manual.pdf). 
+
+Frequently asked questions:
+
 0. [Why aren't my games launching? Why does the windows just close without launching the game? Etc.](#whyyy?)
 1. [How do I merge eXoDOS into my existing LaunchBox installation?](#introduction)
 2. [I have a question related to Win3xO(2015)](#Win3xO)
