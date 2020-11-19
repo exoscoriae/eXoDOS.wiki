@@ -26,6 +26,7 @@ Frequently asked questions:
 21. [Do I need to download ScummVM if I've downloaded eXoDOS?](#scummvmonly)
 22. [Can I rename Launchbox playlists in eXoDOS?](#renameplaylist)
 23. [How do I display game-play or title screen images for games in eXoDOS that don't have covers?](#nocovers)
+24. [How can I get back to a "freshly downloaded" state of eXoDOS?](#cleanexo)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
@@ -114,3 +115,6 @@ The plugin just changes the status of the param "installed" for each game. The p
 
 ## How do I display game-play or title screen images for games in eXoDOS that don't have covers? <a name="nocovers"></a>
 First of all, you need to have a registered version of Launchbox. Go to Tools > Options > Media > Box Front Priorities (or whatever image you want to create a new priority for) > Check something like "Screenshot - Game Title" or "Screenshot - Gameplay". Click OK. Then go back to Tools > Refresh All Images to make it actually appear.
+
+## How can I get back to a "freshly downloaded" state of eXoDOS? <a name="cleanexo"></a>
+If you have the .torrent file you used to download eXoDOS with, you can use TorrentCheck (ask for it on Discord) to restore the files to the downloaded state. 
