@@ -27,7 +27,7 @@ Frequently asked questions:
 22. [Can I rename Launchbox playlists in eXoDOS?](#renameplaylist)
 23. [How do I display game-play or title screen images for games in eXoDOS that don't have covers?](#nocovers)
 24. [How can I get back to a "freshly downloaded" state of eXoDOS?](#cleanexo)
-25. [How can I upgrade eXoDOS v4 to eXODOS v5?] <a name="upgradeexo"></a>
+25. [How can I upgrade eXoDOS v4 to eXODOS v5?](#upgradeexo)
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
