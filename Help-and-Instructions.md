@@ -54,7 +54,7 @@ The files are not in their proper folders. Files *must* exist in the exact same 
 It is unlikely you have downloaded all 7,012 files required. eXoDOS will show all games, regardless of what games you've actually downloaded.
 
 ## Can I have my games on a different drive from my LaunchBox install? <a name="diffdrive"></a>
-Sure. Use [symlinks](https://en.wikipedia.org/wiki/Symbolic_link)
+Sure. Use [symlinks](https://en.wikipedia.org/wiki/Symbolic_link). Here's a handy utility that might help you - [Symlink Helper](https://klocmansoftware.weebly.com/symlink-helper.html).
 
 ## Can I use eXoDOS with just a handful of games? <a name="fewgames"></a>
 Version 5 will offer a download on demand version but while it is possible to download only some games, the front end will still display all of them (and you still have to download all metadata). There is no support for people trying to pull the collection apart.
