@@ -27,6 +27,7 @@ Frequently asked questions:
 22. [Can I rename Launchbox playlists in eXoDOS?](#renameplaylist)
 23. [How do I display game-play or title screen images for games in eXoDOS that don't have covers?](#nocovers)
 24. [How can I get back to a "freshly downloaded" state of eXoDOS?](#cleanexo)
+25. [How can I upgrade eXoDOS v4 to eXODOS v5?] <a name="upgradeexo"></a>
 
 ## Why aren't my games launching? Why does the windows just close without launching the game? Etc. <a name="whyyy"></a>
 Did you download the whole torrent without editing it? Are you sure you didn't move any files around? If you made any changes or didn't download the WHOLE thing, start from scratch!
@@ -118,3 +119,11 @@ First of all, you need to have a registered version of Launchbox. Go to Tools > 
 
 ## How can I get back to a "freshly downloaded" state of eXoDOS? <a name="cleanexo"></a>
 If you have the .torrent file you used to download eXoDOS with, you can use TorrentCheck (ask for it on Discord) to restore the files to the downloaded state. 
+
+## How can I upgrade eXoDOS v4 to eXODOS v5? <a name="upgradeexo"></a>
+To upgrade from v4 to v5, you can save time by doing the following:
+Rename the eXoDOS folder in your v4 directory to eXo.
+Go into the new eXo folder, and rename the GAMES folder to eXoDOS.
+Get the v5 torrent and point it to the v4 folder you renamed the above folders in.
+Now hash and it should use as much as your previous files as possible. Probably around 49%.
+Once you are done, you can use an app like TorrentCheck (see #24) to remove any leftover files that are uneeded.
