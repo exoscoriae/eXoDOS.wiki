@@ -7,7 +7,7 @@ If you're looking for help, head over to [[Help and Instructions]]. Also look at
 # eXoDOS
 
 <p align="center">
-  <img src="https://www.retro-exo.com/img/exodos_cover.jpg">
+  <img src="https://www.retro-exo.com/img/exodosv_cover.jpg">
 </p>
 
 eXoDOS is an attempt to catalog, obtain, and make playable every game developed for the [DOS](https://en.wikipedia.org/wiki/DOS) and [PC Booter](https://en.wikipedia.org/wiki/Self-booting_disk) platform. We strive to find original media rather than using [scene rips](https://en.wikipedia.org/wiki/Warez_scene) or [hacks](https://en.wikipedia.org/wiki/Security_hacker). This collection uses [DosBox](https://en.wikipedia.org/wiki/DOSBox) to allow these older games to play on modern systems. Games supported by [ScummVM](https://en.wikipedia.org/wiki/ScummVM) give the user a choice between emulators. All required emulators are included and have been setup to run all included titles with no prior knowledge or experience required on the users part.
