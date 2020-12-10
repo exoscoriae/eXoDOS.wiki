@@ -129,5 +129,5 @@ Get the v5 torrent and point it to the v4 folder you renamed the above folders i
 Now hash and it should use as much as your previous files as possible. Probably around 49%.
 Once you are done, you can use an app like TorrentCheck (see #24) to remove any leftover files that are uneeded.
 
-## How can I change the full version of eXoDOS v5 to the lite version? <a name="fulltolite"></a>
-Replace the util.zip file in eXoDOS\eXo\util with the one from the lite version.
+## How can I change the full version of eXoDOS v5 to the lite version to save on space? <a name="fulltolite"></a>
+Replace the util.zip file in eXoDOS\eXo\util with the one from the lite version. Now delete all the .zip files from eXoDOS\eXo\eXoDOS but make sure to leave the !dos folder intact.
