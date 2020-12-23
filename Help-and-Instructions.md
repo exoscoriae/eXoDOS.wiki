@@ -141,22 +141,21 @@ Then you have this notion of keymapping. There are 7,200 games in eXoDOS.
 
 You can throw out every single game that has a text parser if you rely on keymapping. good bye every interactive fiction game. Goodbye every early adventure game.
 
-You can throw out flight simulators that use nearly every key on a keyboard
+You can throw out flight simulators that use nearly every key on a keyboard.
 
-You can throw out strategy games that use hot keys and macros like combining ctrl and shift to create selectable unit groups
+You can throw out strategy games that use hot keys and macros like combining ctrl and shift to create selectable unit groups.
 
-You can throw out RPG's that use 10 key item management
+You can throw out RPG's that use 10 key item management.
 
-You can throw out educational games that require typing specific letters
+You can throw out educational games that require typing specific letters.
 
-You can throw out game show games, like jeopardy or wheel of fortune that require typing words(edited)
+You can throw out game show games, like jeopardy or wheel of fortune that require typing words(edited).
 
 Then, once you have eliminated every game that CAN'T be keypmapped you have to try to come up with a standard for how the rest are handled. FPS is generally standard. Action Platform will be about 75% standard, but the other 25% are going to be a huge headache. Once you have thrown out all the above and then tried to come up with a unified control map scheme for the rest of the games, you have such a small subset of DOS games left over that it is a fucking insult to DOS games.
 
 If the use of a keyboard is what is preventing "more people" from using it, then they can fuck right off. It was designed for a keyboard. 
 
-This project is based on preservation not sticking DOS up the ass of every person who wants to play a game. When you start using game rips - you FUCK preservation. When you start tearing DOS games down into little piles that can easily be mapped to a controller, and throw out the rest - you FUCK preservation. When you care more about getting 1/10 of the games to work for people who INSIST on playing DOS games on a retropie and can't be bothered to use a computer or laptop (one of the most ubiquitous machines in the world), - you FUCK preservation. Companies like GOG have FUCKED preservation, with their shitty game rips that alter original files, stripped out drivers they aren't using, and assumption that however they are presenting the game is the only way it should be played. The second you start launching game ripped "ROM" files
-you are doing the same thing.
+This project is based on preservation not sticking DOS up the ass of every person who wants to play a game. When you start using game rips - you FUCK preservation. When you start tearing DOS games down into little piles that can easily be mapped to a controller, and throw out the rest - you FUCK preservation. When you care more about getting 1/10 of the games to work for people who INSIST on playing DOS games on a retropie and can't be bothered to use a computer or laptop (one of the most ubiquitous machines in the world), - you FUCK preservation. Companies like GOG have FUCKED preservation, with their shitty game rips that alter original files, stripped out drivers they aren't using, and assumption that however they are presenting the game is the only way it should be played. The second you start launching game ripped "ROM" files you are doing the same thing.
 
 And you are god damn lucky people like the eXoDOS crew and TDC are out there spending OUR money and OUR time finding original disks and saving the data on them so that the only thing out there isn't some jacked up copy of a cracked game with all the sound ripped out.
 
