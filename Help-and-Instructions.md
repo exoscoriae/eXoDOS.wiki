@@ -159,4 +159,4 @@ This project is based on preservation not sticking DOS up the ass of every perso
 
 And you are god damn lucky people like the eXoDOS crew and TDC are out there spending OUR money and OUR time finding original disks and saving the data on them so that the only thing out there isn't some jacked up copy of a cracked game with all the sound ripped out.
 
-So will eXoDOS ever be ROM based. No.
+Running a DOS Preservation project is not about making every person in the world happy. It is about having respect for the games. It is about trying to make the playable as close to their original form as possible. It is about giving users the ability to experience as many of the hardware options as possible while removing the knowledge base limitations that would otherwise create a gatekeeping environment. It is not about modifying games to make them pleasant to whatever sensibilities exist today.
